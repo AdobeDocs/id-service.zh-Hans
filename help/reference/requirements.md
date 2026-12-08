@@ -29,16 +29,14 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 09ee359440c122702a6ce83708c98af3862c9cc9
 workflow-type: tm+mt
-source-wordcount: 727
+source-wordcount: '727'
 ht-degree: 39%
-
 ---
-
 # Adobe访客ID服务的要求 {#requirements-for-the-experience-cloud-id-service}
 
 查看此部分内容可确保您使用的是访客ID服务所需的正确解决方案、服务和代码版本。
 
-## 要求确保实施成功和支持 {#section-15e54a9e9ad2443cb9dc950b4a78f1f1}
+## 确保实施成功并获得支持的要求 {#section-15e54a9e9ad2443cb9dc950b4a78f1f1}
 
 成功的、受支持的实施符合（或超出）代码要求，并遵循Adobe帮助中的说明。 不受支持的实施将产生意外结果，并妨碍客户关怀团队和我们的工程团队协助您排除或解决访客ID服务相关问题。
 
@@ -50,9 +48,9 @@ ht-degree: 39%
 
 对于非标准实施或手动实施，您必须按照本指南中所述的步骤设置访客ID服务。 与上面的标准实施指南一样，如果代码放置和加载不当，则会创建不受支持的实施。
 
-## CX企业要求：IMS组织ID {#section-a02f537129a64ffbb690d5738d360c26}
+## CX Enterprise要求：IMS组织ID {#section-a02f537129a64ffbb690d5738d360c26}
 
-要使用访客ID服务，您的公司必须启用CX Enterprise并拥有IMS组织ID。 如果您不确定公司的CX企业版状态并需要查找您的IMS组织ID，请查看以下列表。
+要使用访客ID服务，您的公司必须启用CX Enterprise并且拥有IMS组织ID。 如果您不确定公司的CX Enterprise状态并需要查找您的IMS组织ID，请查看以下列表。
 
 >[!IMPORTANT]
 >
@@ -61,22 +59,22 @@ ht-degree: 39%
 <table id="table_6C74B676EB094C568D2439FDCC9A7830"> 
  <thead> 
   <tr> 
-   <th colname="col1" class="entry"> CX企业版状态 </th> 
+   <th colname="col1" class="entry"> CX Enterprise状态 </th> 
    <th colname="col2" class="entry"> 描述 </th> 
   </tr> 
  </thead>
  <tbody> 
   <tr> 
    <td colname="col1"> <p> <b>已启用</b> </p> </td> 
-   <td colname="col2"> <p>如果贵公司已启用CX Enterprise，但您没有您的IMS组织ID，请参阅<a href="https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/organizations.html?lang=zh-Hans" format="https" scope="external">组织ID</a> （向下滚动到<i>查找您的组织ID</i>部分。） </p> </td> 
+   <td colname="col2"> <p>如果贵公司已启用CX Enterprise，但您没有自己的IMS组织ID，请参阅<a href="https://experienceleague.adobe.com/docs/core-services/interface/manage-users-and-products/organizations.html?lang=zh-Hans" format="https" scope="external">组织ID</a> （向下滚动到<i>查找您的组织ID</i>部分。） </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>不确定</b> </p> </td> 
-   <td colname="col2"> <p> 如果您不清楚公司的CX企业状态，请咨询您的Adobe帐户管理人员，确认公司成员是否可以使用Adobe ID登录<a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a>。 如果可以，则表示您已启用，并且管理员可以查看您的IMS组织ID。 要查找IMS组织ID，请参阅<a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=zh-Hans" format="https" scope="external"> CX Enterprise Administration</a>中的“管理页面”部分。 </p> </td> 
+   <td colname="col2"> <p> 如果您不清楚公司的CX Enterprise状态，请咨询您的Adobe帐户管理人员，确认公司成员是否可以使用Adobe ID登录<a href="https://experiencecloud.adobe.com" format="https" scope="external"> marketing.adobe.com</a>。 如果可以，则表示您已启用，并且管理员可以查看您的IMS组织ID。 要查找IMS组织ID，请参阅<a href="https://experienceleague.adobe.com/docs/core-services/interface/experience-cloud.html?lang=zh-Hans" format="https" scope="external"> CX Enterprise管理</a>中的“管理页面”部分。 </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> <p> <b>未启用</b> </p> </td> 
-   <td colname="col2"> <p> 如果贵公司未启用CX Enterprise，请参阅<a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=zh-Hans" format="https" scope="external">核心服务 — 启用您的解决方案</a>以开始使用。 </p> </td> 
+   <td colname="col2"> <p> 如果贵公司未启用CX Enterprise，请参阅<a href="https://experienceleague.adobe.com/docs/core-services/interface/about-core-services/core-services.html?lang=zh-Hans" format="https" scope="external">核心服务 — 启用您的解决方案</a>以开始启用。 </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -91,14 +89,14 @@ ht-degree: 39%
 
 >[!TIP]
 >
->我们建议您使用最新的代码版本，而不是使用要求的最低版本。
+>我们建议您使用最新的代码版本，而不是所需的最低版本。
 
 **JavaScript**
 
 <table id="table_8E773F76DBCB4797A0C117080CA8707C"> 
  <thead> 
   <tr> 
-   <th colname="col1" class="entry"> CX企业解决方案 </th> 
+   <th colname="col1" class="entry"> CX Enterprise解决方案 </th> 
    <th colname="col3" class="entry"> 代码库 </th> 
    <th colname="col4" class="entry"> 版本要求 </th> 
   </tr> 
@@ -148,7 +146,7 @@ ht-degree: 39%
 
 >[!TIP]
 >
->我们建议您使用最新的代码版本，而不是使用要求的最低版本。
+>我们建议您使用最新的代码版本，而不是所需的最低版本。
 
 必须为访客ID服务启用您的SDK代码。 请通过您的 [Adobe Mobile Services](https://mobilemarketing.adobe.com/) 帐户为每个应用程序启用并下载最新的 SDK 代码。 另请参阅：
 
